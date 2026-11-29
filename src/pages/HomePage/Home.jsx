@@ -31,7 +31,7 @@ export default function Home() {
                         <h2>Our Projects</h2>
                         <Link to="/projects">View All</Link>
                     </div>
-                    <div className="grid4">
+                    <div className="grid3">
                         {projects.map((p) => (
                             <div className="card" key={p.name}>
                                 <img
