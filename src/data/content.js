@@ -45,24 +45,24 @@ export const features = [
 
 export const projects = [
     {
-        name: "LP Garden",
-        text: "A modern CityHouse with a refreshed garden.",
-        image: "/images/projects/airport.webp",
+        name: "Al Barari",
+        text: "Developed a private residential community with botanical landscaping.",
+        image: "/images/projects/properties/Private residential community.webp",
     },
     {
-        name: "Flowering House",
-        text: "Flower house with lively greenery.",
-        image: "/images/projects/bank-landscape.webp",
+        name: "Emirates Hills",
+        text: "Designed a private villa community with large gardens.",
+        image: "/images/projects/properties/Private villa community with large gardens.webp",
     },
     {
-        name: "Jhanda Building Garden",
-        text: "A modern building with traditional garden.",
-        image: "/images/projects/college.webp",
+        name: "Madinat Jumeirah",
+        text: "Maintained a resort with landscaped grounds and waterways.",
+        image: "/images/projects/properties/Resort with landscaped grounds and waterways.webp",
     },
     {
-        name: "Ram Scenario Landscape",
-        text: "Guest house with refined landscaping.",
-        image: "/images/projects/guest.webp",
+        name: "Jumeirah Zabeel Saray",
+        text: "Enhanced a palace-style resort with formal gardens.",
+        image: "/images/projects/properties/Palace-style resort with formal gardens.webp",
     },
 ];
 
