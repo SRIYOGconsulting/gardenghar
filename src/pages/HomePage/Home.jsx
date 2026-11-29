@@ -16,7 +16,7 @@ export default function Home() {
                     {features.map((f) => (
                         <div className="card" key={f.title}>
                             <div className="icon-circle">
-                                <img src={f.image} alt={f.text} />
+                                <img src={f.image} alt={f.bgtext} />
                             </div>
                             <h3>{f.title}</h3>
                             <p>{f.text}</p>
@@ -81,7 +81,8 @@ export default function Home() {
                                         alt={`${p.author} profile`}
                                         onError={(event) => {
                                             event.currentTarget.onerror = null;
-                                            event.currentTarget.src = DEFAULT_PROFILE_PIC;
+                                            event.currentTarget.src =
+                                                DEFAULT_PROFILE_PIC;
                                         }}
                                     />
                                     <small>
@@ -105,7 +106,8 @@ export default function Home() {
                                 alt={`${t.name} profile`}
                                 onError={(event) => {
                                     event.currentTarget.onerror = null;
-                                    event.currentTarget.src = DEFAULT_PROFILE_PIC;
+                                    event.currentTarget.src =
+                                        DEFAULT_PROFILE_PIC;
                                 }}
                             />
                             <p>“{t.text}”</p>
