@@ -70,7 +70,7 @@ export const posts = [
     {
         id: 1,
         title: "How Flowers Bring Happiness",
-        author: "Pasang Tamang",
+        author: "Ian",
         date: "16 March 2026",
         read: "5 min",
         image: "/images/blogImg/blog1.webp",

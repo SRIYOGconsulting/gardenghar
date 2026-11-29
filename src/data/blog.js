@@ -1,14 +1,15 @@
 const AUTHORS = {
-    Pasang: "Pasang Tamang",
-    Alok: "Alok Shah",
-    Bhim: "Bhim Thapa",
+    Ian: "ian dooley",
+    Urvesh: "Urvesh Ghelani",
+    Vince: "Vince Fleming",
+    Eric: "Eric Edwan"
 };
 
 export const posts = [
     {
         slug: "why-every-home-deserves-a-garden",
         group: "popular",
-        author: AUTHORS.Pasang,
+        author: AUTHORS.Ian,
         date: "29/07/2025",
         read: "5 min",
         title: "Why Every Home Deserves a Garden",
@@ -23,7 +24,7 @@ export const posts = [
     {
         slug: "flowers-that-bring-colour-to-any-space",
         group: "featured",
-        author: AUTHORS.Pasang,
+        author: AUTHORS.Ian,
         date: "29/07/2025",
         read: "5 min",
         title: "Flowers That Bring Colour to Any Space",
@@ -38,7 +39,7 @@ export const posts = [
     {
         slug: "why-green-spaces-matter",
         group: "featured",
-        author: AUTHORS.Bhim,
+        author: AUTHORS.Vince,
         date: "29/07/2025",
         read: "5 min",
         title: "Why Green Spaces Matter for Every Community",
@@ -53,7 +54,7 @@ export const posts = [
     {
         slug: "how-to-detox-your-life-naturally",
         group: "recent",
-        author: AUTHORS.Pasang,
+        author: AUTHORS.Ian,
         date: "29/07/2025",
         read: "5 min",
         title: "How to Detox Your Life Naturally With Everyday Habits",
@@ -68,7 +69,7 @@ export const posts = [
     {
         slug: "happiness-is-homemade-and-homegrown",
         group: "recent",
-        author: AUTHORS.Alok,
+        author: AUTHORS.Urvesh,
         date: "29/07/2025",
         read: "5 min",
         title: "Happiness is Homemade — and Homegrown",
@@ -83,7 +84,7 @@ export const posts = [
     {
         slug: "how-mindfulness-and-gardening-go-hand-in-hand",
         group: "recent",
-        author: AUTHORS.Alok,
+        author: AUTHORS.Eric,
         date: "29/07/2025",
         read: "5 min",
         title: "How Mindfulness and Gardening Go Hand in Hand",
@@ -98,7 +99,7 @@ export const posts = [
     {
         slug: "why-gardening-services-are-the-future-of-urban-living",
         group: "recent",
-        author: AUTHORS.Alok,
+        author: AUTHORS.Urvesh,
         date: "29/07/2025",
         read: "5 min",
         title: "Why Gardening Services Are the Future of Urban Living",
@@ -113,7 +114,7 @@ export const posts = [
     {
         slug: "green-is-the-new-lifestyle",
         group: "recent",
-        author: AUTHORS.Pasang,
+        author: AUTHORS.Ian,
         date: "29/07/2025",
         read: "5 min",
         title: "Green is the New Lifestyle – Embrace the Garden Life",
@@ -128,7 +129,7 @@ export const posts = [
     {
         slug: "plants-natures-timeless-gift",
         group: "recent",
-        author: AUTHORS.Bhim,
+        author: AUTHORS.Vince,
         date: "29/07/2025",
         read: "5 min",
         title: "Plants: Nature’s Timeless Gift for a Healthier, Happier Life",
