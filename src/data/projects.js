@@ -87,22 +87,26 @@ export const projects = [
   {
     "slug": "public-park-landscape-2",
     "title": "Urban Park Landscape",
-    "text": "Revitalized urban park spaces with sustainable landscaping and community-friendly greenery."
+    "text": "Revitalized urban park spaces with sustainable landscaping and community-friendly greenery.",
+    "img": "/images/projects/public-park-landscape.webp"
   },
   {
     "slug": "event-venue-garden-1",
     "title": "Event Venue Garden",
-    "text": "Designed elegant banquet gardens with decorative plants and floral arrangements for events."
+    "text": "Designed elegant banquet gardens with decorative plants and floral arrangements for events.",
+    "img": "/images/projects/restaurant-outdoor.webp"
   },
   {
     "slug": "hospital-healing-garden-1",
     "title": "Hospital Healing Garden",
-    "text": "Created healing garden environments with calming greenery for patient wellness and recovery."
+    "text": "Created healing garden environments with calming greenery for patient wellness and recovery.",
+    "img": "/images/projects/hospital.webp"
   },
   {
     "slug": "event-venue-garden-2",
     "title": "Banquet Venue Landscape",
-    "text": "Enhanced banquet venues with premium landscaping and decorative outdoor event spaces."
+    "text": "Enhanced banquet venues with premium landscaping and decorative outdoor event spaces.",
+    "img": "/images/projects/resort-lawn-and-garden.webp"
   },
   {
     "slug": "college",
@@ -112,12 +116,14 @@ export const projects = [
   {
     "slug": "event-venue-garden-3",
     "title": "Event Garden",
-    "text": "Developed luxury event garden spaces with premium lawns and floral setups."
+    "text": "Developed luxury event garden spaces with premium lawns and floral setups.",
+    "img": "/images/projects/restaurant-outdoor.webp"
   },
   {
     "slug": "hospital-healing-garden-2",
     "title": "Hospital Healing Landscape",
-    "text": "Built peaceful hospital landscapes focused on patient comfort and green healing environments."
+    "text": "Built peaceful hospital landscapes focused on patient comfort and green healing environments.",
+    "img": "/images/projects/hospital.webp"
   },
 ];
 
