@@ -45,19 +45,22 @@ export const features = [
 
 export const projects = [
     {
-        name: "Al Barari",
+        slug: "al-barari",
+        title: "Al Barari",
         text: "Developed a private residential community with botanical landscaping.",
-        image: "/images/projects/properties/Private residential community.webp",
+        img: "/images/projects/properties/Private residential community.webp",
     },
     {
-        name: "Emirates Hills",
+        slug: "emirates-hills",
+        title: "Emirates Hills",
         text: "Designed a private villa community with large gardens.",
-        image: "/images/projects/properties/Private villa community with large gardens.webp",
+        img: "/images/projects/properties/Private villa community with large gardens.webp",
     },
     {
-        name: "Madinat Jumeirah",
+        slug: "madinat-jumeirah",
+        title: "Madinat Jumeirah",
         text: "Maintained a resort with landscaped grounds and waterways.",
-        image: "/images/projects/properties/Resort with landscaped grounds and waterways.webp",
+        img: "/images/projects/properties/Resort with landscaped grounds and waterways.webp",
     },
 ];
 

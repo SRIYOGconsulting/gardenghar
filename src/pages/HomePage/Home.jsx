@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import Hero from "../../components/Hero/Hero.jsx";
 import { features, projects, posts, testimonials } from "../../data/content.js";
 import { services } from "../../data/services.js";
+import ProjectCard from "../../components/ProjectCard/ProjectCard";
 import ServiceCard from "../../components/ServiceCard/ServiceCard.jsx";
 import BlogCard from "../../components/BlogCard/BlogCard.jsx";
 import { DEFAULT_PROFILE_PIC, getProfilePic } from "../../data/profilePics.js";
@@ -32,17 +33,9 @@ export default function Home() {
                         <h2>Our Projects</h2>
                         <Link to="/projects">View All</Link>
                     </div>
-                    <div className="grid3">
+                    <div className="project-grid">
                         {projects.map((p) => (
-                            <div className="card" key={p.name}>
-                                <img
-                                    className="img"
-                                    src={p.image}
-                                    alt={p.name}
-                                />
-                                <h3>{p.name}</h3>
-                                <p>{p.text}</p>
-                            </div>
+                            <ProjectCard key={p.slug} project={p} />
                         ))}
                     </div>
                 </div>
