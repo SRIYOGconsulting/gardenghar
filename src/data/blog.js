@@ -2,7 +2,8 @@ const AUTHORS = {
     Ian: "Ian dooley",
     Urvesh: "Urvesh Ghelani",
     Vince: "Vince Fleming",
-    Eric: "Eric Edwan"
+    Eric: "Eric Edwan",
+    Jakie: "Jakie Neckos"
 };
 
 export const posts = [
@@ -24,7 +25,7 @@ export const posts = [
     {
         slug: "flowers-that-bring-colour-to-any-space",
         group: "featured",
-        author: AUTHORS.Ian,
+        author: AUTHORS.Jakie,
         date: "29/07/2025",
         read: "5 min",
         title: "Flowers That Bring Colour to Any Space",

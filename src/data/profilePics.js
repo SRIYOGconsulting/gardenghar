@@ -9,6 +9,7 @@ const profilePics = {
     "Mohmmed Hashimy": "/profile-pic/mohmeed.webp",
     "Ali Maktoum": "/profile-pic/ali.webp",
     "Sara Al Hashimy": "/profile-pic/sara.webp",
+    "Jakie Neckos" : "/profile-pic/Jakie Neckos.webp",
 };
 
 export function getProfilePic(name) {

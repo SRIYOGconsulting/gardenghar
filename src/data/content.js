@@ -75,7 +75,7 @@ export const posts = [
     {
         slug: "flowers-that-bring-colour-to-any-space",
         group: "featured",
-        author: "Ian dooley",
+        author: "Jakie Neckos",
         date: "29/07/2025",
         read: "5 min",
         title: "Flowers That Bring Colour to Any Space",
