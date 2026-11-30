@@ -3,6 +3,7 @@ import Hero from "../../components/Hero/Hero.jsx";
 import { features, projects, posts, testimonials } from "../../data/content.js";
 import { services } from "../../data/services.js";
 import ServiceCard from "../../components/ServiceCard/ServiceCard.jsx";
+import BlogCard from "../../components/BlogCard/BlogCard.jsx";
 import { DEFAULT_PROFILE_PIC, getProfilePic } from "../../data/profilePics.js";
 
 export default function Home() {
@@ -65,31 +66,9 @@ export default function Home() {
                         <h2>Latest Updates</h2>
                         <Link to="/blog">View All</Link>
                     </div>
-                    <div className="grid3">
-                        {posts.map((p) => (
-                            <div className="card" key={p.id}>
-                                <img
-                                    className="img"
-                                    src={p.image}
-                                    alt={p.title}
-                                />
-                                <h3>{p.title}</h3>
-                                <div className="post-author">
-                                    <img
-                                        className="profile-pic"
-                                        src={getProfilePic(p.author)}
-                                        alt={`${p.author} profile`}
-                                        onError={(event) => {
-                                            event.currentTarget.onerror = null;
-                                            event.currentTarget.src =
-                                                DEFAULT_PROFILE_PIC;
-                                        }}
-                                    />
-                                    <small>
-                                        {p.author} • {p.date} • {p.read}
-                                    </small>
-                                </div>
-                            </div>
+                    <div className="blog-grid3">
+                        {posts.map((p, i) => (
+                            <BlogCard key={p.slug} post={p} index={i + 3} />
                         ))}
                     </div>
                 </div>

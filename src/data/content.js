@@ -62,29 +62,35 @@ export const projects = [
 ];
 
 export const posts = [
-    {
-        id: 1,
-        title: "How Flowers Bring Happiness",
+   {
+        slug: "why-every-home-deserves-a-garden",
+        group: "popular",
         author: "Ian dooley",
-        date: "16 March 2026",
+        date: "29/07/2025",
         read: "5 min",
-        image: "/images/blogImg/blog1.webp",
+        title: "Why Every Home Deserves a Garden",
+        excerpt:
+            "A garden adds colour, fresh air and calm to any home, no matter how small the space is …",
     },
     {
-        id: 2,
-        title: "How to Start a Gardening Business",
-        author: "Eric Edwan",
-        date: "13 March 2026",
+        slug: "flowers-that-bring-colour-to-any-space",
+        group: "featured",
+        author: "Ian dooley",
+        date: "29/07/2025",
         read: "5 min",
-        image: "/images/blogImg/blog2.webp",
+        title: "Flowers That Bring Colour to Any Space",
+        excerpt:
+            "From roses to marigolds, the right flowers can lift the mood of any garden, terrace or entrance …",
     },
     {
-        id: 3,
-        title: "Flowers and Mental Health",
-        author: "jurica koletic",
-        date: "6 March 2026",
+        slug: "why-green-spaces-matter",
+        group: "featured",
+        author: "Vince Fleming",
+        date: "29/07/2025",
         read: "5 min",
-        image: "/images/blogImg/blog3.webp",
+        title: "Why Green Spaces Matter for Every Community",
+        excerpt:
+            "Parks and gardens clean the air, calm the mind and bring neighbours together …",
     },
 ];
 
