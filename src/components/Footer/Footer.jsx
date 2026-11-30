@@ -60,7 +60,10 @@ export default function Footer() {
                         </Link>
                     </div>
                 </div>
-                <p className="copy">© Gulf Gardening </p>
+                <p className="copy">
+                    © {new Date().getFullYear()} Gulf Gardening. All Rights
+                    Reserved.
+                </p>
             </footer>
         </div>
     );
