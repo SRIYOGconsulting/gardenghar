@@ -1,5 +1,5 @@
 const AUTHORS = {
-    Ian: "ian dooley",
+    Ian: "Ian dooley",
     Urvesh: "Urvesh Ghelani",
     Vince: "Vince Fleming",
     Eric: "Eric Edwan"

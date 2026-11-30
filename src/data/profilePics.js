@@ -1,9 +1,9 @@
 export const DEFAULT_PROFILE_PIC = "/profile-pic/vicky-hladynets.webp";
 
 const profilePics = {
-    "ian dooley": "/profile-pic/joseph-gonzalez",
+    "Ian dooley": "/profile-pic/joseph-gonzalez",
     "Eric Edwan": "/profile-pic/eric.webp",
-    "Arman Tamang": "/profile-pic/jurica-koletic.webp",
+    "jurica koletic": "/profile-pic/jurica-koletic.webp",
     "Urvesh Ghelani": "/profile-pic/Urvesh Ghelani.webp",
     "Vince Fleming": "/profile-pic/vince.webp",
     "Mohmmed Hashimy": "/profile-pic/mohmeed.webp",

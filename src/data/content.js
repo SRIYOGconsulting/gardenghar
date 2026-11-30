@@ -59,18 +59,13 @@ export const projects = [
         text: "Maintained a resort with landscaped grounds and waterways.",
         image: "/images/projects/properties/Resort with landscaped grounds and waterways.webp",
     },
-    {
-        name: "Jumeirah Zabeel Saray",
-        text: "Enhanced a palace-style resort with formal gardens.",
-        image: "/images/projects/properties/Palace-style resort with formal gardens.webp",
-    },
 ];
 
 export const posts = [
     {
         id: 1,
         title: "How Flowers Bring Happiness",
-        author: "Ian",
+        author: "Ian dooley",
         date: "16 March 2026",
         read: "5 min",
         image: "/images/blogImg/blog1.webp",
@@ -86,7 +81,7 @@ export const posts = [
     {
         id: 3,
         title: "Flowers and Mental Health",
-        author: "Arman Tamang",
+        author: "jurica koletic",
         date: "6 March 2026",
         read: "5 min",
         image: "/images/blogImg/blog3.webp",
