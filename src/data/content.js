@@ -106,11 +106,11 @@ export const testimonials = [
     {
         name: "Ali Maktoum",
         place: "Hotel",
-        text: "We renovated our garden with GardenGhar. The team was friendly and understood exactly what we wanted. Now it feels like a resort. Highly recommended!",
+        text: "We renovated our garden with Gulf Gardening. The team was friendly and understood exactly what we wanted. Now it feels like a resort. Highly recommended!",
     },
     {
         name: "Sara Al Hashimy",
         place: "Guest House",
-        text: "Our lawn was in good condition. GardenSewa handled turfing and care. Within weeks, everything turned green and fresh again.",
+        text: "Our lawn was in good condition. Gulf Gardening handled turfing and care. Within weeks, everything turned green and fresh again.",
     },
 ];
