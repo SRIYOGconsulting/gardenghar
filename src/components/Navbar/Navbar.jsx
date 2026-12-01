@@ -52,13 +52,20 @@ export default function Navbar() {
                         />
                         Gulf Gardening
                     </Link>
-                    <button
-                        className="menu-btn"
-                        onClick={() => setOpen(!open)}
-                        aria-label="Menu"
-                    >
-                        ☰
-                    </button>
+
+                    <div className="nav-actions">
+                        <div>
+                            <img src="/svg/Layout-svg/phone.svg" />
+                        </div>
+                        <button
+                            className="menu-btn"
+                            onClick={() => setOpen(!open)}
+                            aria-label="Menu"
+                        >
+                            ☰
+                        </button>
+                    </div>
+
                     <nav
                         className={open ? "links open" : "links"}
                         onClick={() => setOpen(false)}

@@ -14,6 +14,17 @@
     padding: 10px 0;
 }
 
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-actions img {
+    width: 24px;
+    height: 24px;
+}
+
 .logo {
     font-weight: 700;
     font-size: 1.3rem;
