@@ -22,7 +22,7 @@ export default function Hero() {
                 <h1>{s.title}</h1>
                 <h2>{s.text}</h2>
                 <Link to="/about" className="btn ghost">
-                    Learn About Us
+                    About Us
                 </Link>{" "}
                 <Link to="/book" className="btn">
                     Book a Service

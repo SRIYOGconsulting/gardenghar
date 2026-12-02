@@ -100,17 +100,17 @@ export const posts = [
 export const testimonials = [
     {
         name: "Mohmmed Hashimy",
-        place: "Resort",
+        place: "Al Barari",
         text: "They manage our garden, and I am very satisfied with their work. They cleaned everything, planted new flowers, and even gave tips on how to take care of plants.",
     },
     {
         name: "Ali Maktoum",
-        place: "Hotel",
+        place: "Emirates Hills",
         text: "We renovated our garden with Gulf Gardening. The team was friendly and understood exactly what we wanted. Now it feels like a resort. Highly recommended!",
     },
     {
         name: "Sara Al Hashimy",
-        place: "Guest House",
+        place: "Madinat Jumeriah",
         text: "Our lawn was in good condition. Gulf Gardening handled turfing and care. Within weeks, everything turned green and fresh again.",
     },
 ];

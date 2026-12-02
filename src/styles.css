@@ -177,6 +177,21 @@ textarea:focus-visible {
 .card .profile-pic {
     margin: 0 auto 10px;
 }
+.testimonial-card {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+.testimonial-card p {
+    display: flex;
+    flex: 1;
+    align-items: center;
+}
+.testimonial-card .profile-pic {
+    width: 50px;
+    height: 50px;
+    flex: 0 0 50px;
+}
 .profile-pic {
     width: 40px;
     height: 40px;
@@ -290,6 +305,9 @@ img.img {
     .grid3,
     .grid4 {
         grid-template-columns: 1fr;
+    }
+    .home-feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .row {
         align-items: flex-start;
