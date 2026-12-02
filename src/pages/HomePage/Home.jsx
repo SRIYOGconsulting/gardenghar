@@ -14,7 +14,7 @@ export default function Home() {
 
             <section className="section container">
                 <h2>Why Choose Us?</h2>
-                <div className="grid4">
+                <div className="grid4 home-feature-grid">
                     {features.map((f) => (
                         <div className="card" key={f.title}>
                             <div className="icon-circle">
@@ -71,7 +71,10 @@ export default function Home() {
                 <h2>Testimonials</h2>
                 <div className="grid3">
                     {testimonials.map((t) => (
-                        <blockquote className="card" key={t.name}>
+                        <blockquote
+                            className="card testimonial-card"
+                            key={t.name}
+                        >
                             <img
                                 className="profile-pic"
                                 src={getProfilePic(t.name)}
