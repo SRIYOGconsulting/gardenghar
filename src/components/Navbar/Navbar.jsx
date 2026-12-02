@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link, NavLink } from "react-router-dom";
 import "./Navbar.css";
 
@@ -15,33 +15,21 @@ const links = [
 
 export default function Navbar() {
     const [open, setOpen] = useState(false);
+
+    useEffect(() => {
+        document.body.style.overflow = open ? "hidden" : "";
+
+        const onKey = (e) => e.key === "Escape" && setOpen(false);
+        window.addEventListener("keydown", onKey);
+
+        return () => {
+            document.body.style.overflow = "";
+            window.removeEventListener("keydown", onKey);
+        };
+    }, [open]);
+
     return (
         <>
-            <div className="topbar">
-                <div className="container topbar-inner">
-                    <span>
-                        Helpline Number:{" "}
-                        <a href="tel:  +9779852024365">+977-9852024365</a>
-                    </span>
-                    <div className="socials">
-                        <a href="https://facebook.com" aria-label="Facebook">
-                            f
-                        </a>
-                        <a
-                            href="https://www.linkedin.com"
-                            aria-label="LinkedIn"
-                            target="_blank"
-                            rel="noreferrer"
-                        >
-                            in
-                        </a>
-                        <a href="https://Pinterest.com" aria-label="Pinterest">
-                            p
-                        </a>
-                    </div>
-                </div>
-            </div>
-
             <header className="nav">
                 <div className="container nav-inner">
                     <Link to="/" className="logo">
@@ -64,17 +52,40 @@ export default function Navbar() {
                         </div>
                         <button
                             className="menu-btn"
-                            onClick={() => setOpen(!open)}
+                            onClick={() => setOpen(true)}
                             aria-label="Menu"
                         >
                             <img src="/svg/Layout-svg/hamburger.svg" />
                         </button>
                     </div>
 
+                    <div
+                        className={open ? "overlay show" : "overlay"}
+                        onClick={() => setOpen(false)}
+                    />
+
                     <nav
                         className={open ? "links open" : "links"}
                         onClick={() => setOpen(false)}
                     >
+                        <div className="links-top">
+                            <Link to="/" className="logo">
+                                <img
+                                    src="/favicon/favicon-64x64.png"
+                                    alt=""
+                                    className="logo-icon"
+                                />
+                                Gulf Gardening
+                            </Link>
+                            <button
+                                className="close-btn"
+                                aria-label="Close menu"
+                                onClick={() => setOpen(false)}
+                            >
+                                ✕
+                            </button>
+                        </div>
+
                         {links.map(([to, label]) => (
                             <NavLink key={to} to={to} end={to === "/"}>
                                 {label}

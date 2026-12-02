@@ -1,3 +1,8 @@
+.links-top,
+.overlay {
+    display: none;
+}
+
 .nav {
     position: sticky;
     top: 0;
@@ -117,28 +122,80 @@
     .menu-btn {
         display: block;
     }
+    
+    .nav {
+        backdrop-filter: none;
+        background: #fff;
+    }
+
     .links {
-        display: none;
-        position: absolute;
-        top: 100%;
+        position: fixed;
+        top: 0;
         left: 0;
-        right: 0;
+        bottom: 0;
+        width: 80%;
+        max-width: 320px;
         background: #fff;
         flex-direction: column;
         align-items: stretch;
         gap: 4px;
-        padding: 12px clamp(16px, 4vw, 32px) 20px;
-        border-top: 1px solid var(--border);
-        box-shadow: 0 14px 18px rgb(20 48 26 / 10%);
+        padding: 16px 20px 24px;
+        overflow-y: auto;
+        z-index: 1001;
+        box-shadow: 0 0 30px rgb(0 0 0 / 20%);
+
+        transform: translateX(-100%);
+        visibility: hidden;
+        transition: transform 0.3s ease, visibility 0.3s;
     }
     .links.open {
-        display: flex;
+        transform: translateX(0);
+        visibility: visible;
     }
+
+    .links-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 14px;
+        margin-bottom: 10px;
+        border-bottom: 1px solid var(--border);
+    }
+    .close-btn {
+        background: none;
+        border: 0;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
     .links a {
-        text-align: center;
+        text-align: left;
+        padding: 12px 14px;
     }
     .links a.btn {
-        margin: 8px 0 0;
+        margin: 12px 0 0;
+        text-align: center;
+    }
+
+    .links .logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 0;
+}
+
+    .overlay {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgb(0 0 0 / 50%);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+        z-index: 1000;
+    }
+    .overlay.show {
+        opacity: 1;
+        pointer-events: auto;
     }
 }
 
