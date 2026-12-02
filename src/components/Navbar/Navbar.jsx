@@ -54,15 +54,20 @@ export default function Navbar() {
                     </Link>
 
                     <div className="nav-actions">
-                        <div>
-                            <img src="/svg/Layout-svg/phone.svg" />
+                        <div className="phone-btn">
+                            <a href="https://wa.me/9779802220030">
+                                <img
+                                    src="/svg/Layout-svg/phone.svg"
+                                    alt="A phone icon"
+                                />
+                            </a>
                         </div>
                         <button
                             className="menu-btn"
                             onClick={() => setOpen(!open)}
                             aria-label="Menu"
                         >
-                            ☰
+                            <img src="/svg/Layout-svg/hamburger.svg" />
                         </button>
                     </div>
 
