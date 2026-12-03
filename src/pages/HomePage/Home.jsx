@@ -47,8 +47,13 @@ export default function Home() {
                     <Link to="/services">View All</Link>
                 </div>
                 <div className="grid3">
-                    {services.slice(0, 6).map((s, i) => (
-                        <ServiceCard key={s.slug} service={s} index={i} />
+                    {services.slice(0, 4).map((s, i) => (
+                        <ServiceCard
+                            key={s.slug}
+                            service={s}
+                            index={services.indexOf(s)}
+                            showText
+                        />
                     ))}
                 </div>
             </section>
