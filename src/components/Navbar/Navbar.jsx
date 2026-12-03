@@ -45,7 +45,7 @@ export default function Navbar() {
                         <div className="phone-btn">
                             <a href="https://wa.me/9779802220030">
                                 <img
-                                    src="/svg/Layout-svg/phone.svg"
+                                    src="/svg/Layout-svg/phone2.svg"
                                     alt="A phone icon"
                                 />
                             </a>

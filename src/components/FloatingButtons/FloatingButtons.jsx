@@ -9,7 +9,7 @@ export default function FloatingButtons() {
                 aria-label="Call us"
             >
                 <img
-                    src="/svg/Layout-svg/phone.svg"
+                    src="/svg/Layout-svg/phone2.svg"
                     alt="a phone icon"
                     className="svg-img"
                 />
