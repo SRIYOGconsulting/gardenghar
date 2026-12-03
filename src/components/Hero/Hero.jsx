@@ -19,8 +19,18 @@ export default function Hero() {
     return (
         <section className="hero" style={heroStyle}>
             <div className="container">
-                <h1>{s.title}</h1>
-                <h2>{s.text}</h2>
+                <div className="hero-copy">
+                    {slides.map((slide, n) => (
+                        <div
+                            key={n}
+                            className={n === i ? "hero-slide on" : "hero-slide"}
+                            aria-hidden={n !== i}
+                        >
+                            <h1>{slide.title}</h1>
+                            <h2>{slide.text}</h2>
+                        </div>
+                    ))}
+                </div>
                 <Link to="/about" className="btn ghost">
                     About Us
                 </Link>{" "}
