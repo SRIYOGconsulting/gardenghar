@@ -1,5 +1,6 @@
 import { useState } from "react";
 import PageHeader from "../../components/PageHeader/PageHeader.jsx";
+import "./Contact.css";
 
 export default function Contact() {
     const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -49,6 +50,20 @@ export default function Contact() {
                         <button className="btn">Send</button>
                     </form>
                 )}
+            </section>
+            <section className="section alt">
+                <div className="container">
+                    <h2 style={{ textAlign: "center" }}>Our Location</h2>
+                    <div className="map-wrap">
+                        <iframe
+                            title="Gulf Gardening location"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d468584.5957018401!2d55.22748795!3d25.076022449999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43496ad9c645%3A0xbde66e5084295162!2sDubai%20-%20United%20Arab%20Emirates!5e1!3m2!1sen!2snp!4v1796274211097!5m2!1sen!2snp"
+                            loading="lazy"
+                            referrerPolicy="no-referrer-when-downgrade"
+                            allowFullScreen
+                        ></iframe>
+                    </div>
+                </div>
             </section>
         </>
     );
