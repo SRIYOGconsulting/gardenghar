@@ -11,7 +11,7 @@ export default function ServiceCard({ service, index = 0, showText = false }) {
     };
 
     return (
-        <div className="card link-card">
+        <div className="card service-card">
             <img
                 className="img"
                 src={`/images/services/${service.slug}.webp`}
@@ -22,7 +22,12 @@ export default function ServiceCard({ service, index = 0, showText = false }) {
             <h3>{service.title}</h3>
             {showText && <p>{service.short}</p>}
 
-            <button className="btn cta-services-learn">Learn More</button>
+            <Link
+                className="btn cta-services-learn"
+                to={`/services/${service.slug}`}
+            >
+                Learn More
+            </Link>
         </div>
     );
 }
