@@ -26,11 +26,16 @@
 }
 
 .fab.call img {
+    width: 30px;
+    height: 30px;
+    
     filter: brightness(0) invert(1);
     animation: ring 1.5s ease-in-out infinite;
     transform-origin: 50% 50%;
 }
 .fab.whatsapp img {
+    width: 30px;
+    height: 30px;
     filter: brightness(0) invert(1);
 }
 .fab.whatsapp {
