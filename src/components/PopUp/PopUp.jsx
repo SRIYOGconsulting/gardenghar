@@ -23,7 +23,6 @@ const getTodayKey = () => {
 };
 
 const PopUp = () => {
-    // show only once per browser tab session
     const [seen] = useState(() => {
         try {
             return localStorage.getItem("PopUpSeenDate") === getTodayKey();
@@ -32,7 +31,6 @@ const PopUp = () => {
         }
     });
     const [showPopUp, setShowPopUp] = useState(!seen);
-    const [timeLeft, setTimeLeft] = useState(5);
     const [imageSrc, setImageSrc] = useState(null);
 
     const handleClose = () => {
@@ -42,7 +40,6 @@ const PopUp = () => {
         window.dispatchEvent(new Event("PopUp-closed"));
     };
 
-    // mark as seen + lock scroll
     useEffect(() => {
         if (!seen) {
             try {
@@ -55,23 +52,6 @@ const PopUp = () => {
         };
     }, [seen]);
 
-    // auto close after 10s
-    useEffect(() => {
-        if (!showPopUp) return;
-        const timer = setTimeout(handleClose, 10000);
-        return () => clearTimeout(timer);
-    }, [showPopUp]);
-
-    // 5s countdown before the X button works
-    useEffect(() => {
-        if (!showPopUp) return;
-        const interval = setInterval(() => {
-            setTimeLeft((prev) => (prev <= 1 ? 0 : prev - 1));
-        }, 1000);
-        return () => clearInterval(interval);
-    }, [showPopUp]);
-
-    // pick today's image, fall back to default
     const today = new Date();
     const dailySrc = `/roadblock/${monthNames[today.getMonth()]}/${today.getDate()}.jpg`;
     const fallbackSrc = "/roadblock/default/default.jpg";
@@ -90,10 +70,10 @@ const PopUp = () => {
             <div className="PopUp-box">
                 <button
                     className="PopUp-close"
-                    onClick={() => timeLeft <= 0 && handleClose()}
-                    disabled={timeLeft > 0}
+                    onClick={handleClose}
+                    aria-label="Close popup"
                 >
-                    {timeLeft > 0 ? timeLeft : "X"}
+                    X
                 </button>
 
                 <img src={imageSrc} alt="Advertisement" className="PopUp-img" />

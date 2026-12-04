@@ -35,12 +35,7 @@
   cursor: pointer;
 }
 
-.PopUp-close:disabled {
-  cursor: not-allowed;
-  opacity: 0.8;
-}
-
-.PopUp-close:not(:disabled):hover {
+.PopUp-close:hover {
   background: #044c4a;
 }
 

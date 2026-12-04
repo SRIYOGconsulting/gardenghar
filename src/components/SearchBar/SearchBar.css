@@ -31,6 +31,9 @@
 .search input::placeholder {
     color: #7a857c;
 }
+.search input:focus-visible {
+    outline: none;
+}
 
 @media (max-width: 600px) {
     .search {
