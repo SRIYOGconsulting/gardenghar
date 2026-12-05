@@ -31,12 +31,14 @@ export default function Hero() {
                         </div>
                     ))}
                 </div>
-                <Link to="/about" className="btn ghost">
-                    About Us
-                </Link>{" "}
-                <Link to="/book" className="btn">
-                    Book a Service
-                </Link>
+                <div className="link-buttons">
+                    <Link to="/about" className="btn ghost">
+                        About Us
+                    </Link>
+                    <Link to="/book" className="btn">
+                        Book a Service
+                    </Link>
+                </div>
                 <div className="dots">
                     {slides.map((_, n) => (
                         <button

@@ -48,6 +48,11 @@
     font-size: clamp(1rem, 2vw, 1.15rem);
 }
 
+.link-buttons {
+    display: flex;
+    gap: 10px;
+}
+
 .dots {
     margin-top: 24px;
     display: flex;
