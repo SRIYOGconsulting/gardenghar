@@ -148,7 +148,8 @@ textarea:focus-visible {
     border: 1px solid var(--border);
     border-radius: 16px;
     padding: 22px;
-    display: block;
+    display: flex;
+    flex-direction: column;
     color: inherit;
     text-align: center;
     box-shadow: 0 3px 12px rgb(22 48 26 / 3%);
@@ -282,6 +283,11 @@ textarea:focus-visible {
 
 .card p {
     margin-top: 6px;
+}
+
+.card .btn {
+    margin-top: auto;
+    align-self: center;
 }
 
 img.img {
