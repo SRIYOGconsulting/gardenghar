@@ -39,13 +39,13 @@ export default function Footer() {
                         <h4>Quick Links</h4>
                         <Link to="/blog">Blog</Link>
                         <Link to="/projects">Projects</Link>
-                        <Link to="/gallery">Gallery</Link>
+                        <Link to="/book">Book a Service</Link>
                     </div>
                     <div>
                         <h4>Explore</h4>
                         <Link to="/about">About</Link>
-                        <Link to="/services">Services</Link>
-                        <Link to="/book">Book a Service</Link>
+                        <Link to="/learn">Learn</Link>
+                        <Link to="/gallery">Gallery</Link>
                     </div>
                     <div>
                         <h4>Contact</h4>
