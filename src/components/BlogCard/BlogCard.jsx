@@ -27,21 +27,12 @@ export default function BlogCard({ post, variant = "recent", index = 0 }) {
                         }}
                     />
                     <span>{post.author}</span>
-                    <span className="sep">•</span>
-                    <span>{post.date}</span>
-                    <span className="read">
-                        <img
-                            src="/svg/BlogPage-svg/clock.svg"
-                            alt="a clock icon"
-                            className="svg-img"
-                        />
-                        {post.read}
-                    </span>
                 </div>
 
                 <h3>
                     <Link to={to}>{post.title}</Link>
                 </h3>
+                <span className="blog-date">{post.date}</span>
                 <p>{post.excerpt}</p>
 
                 <Link to={to} className="read-more">
@@ -52,6 +43,14 @@ export default function BlogCard({ post, variant = "recent", index = 0 }) {
                         className="svg-img"
                     />
                 </Link>
+                <span className="blog-reading-time">
+                    <img
+                        src="/svg/BlogPage-svg/clock.svg"
+                        alt=""
+                        className="svg-img"
+                    />
+                    {post.read}
+                </span>
             </div>
         </article>
     );
