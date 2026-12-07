@@ -9,15 +9,11 @@ export default function ProjectCard({ project, index = 0 }) {
         }
     };
 
-    const image = project.img
-        ? encodeURI(project.img)
-        : `/images/projects/${project.slug}.webp`;
-
     return (
         <article className="project-card">
             <div className="project-img">
                 <img
-                    src={image}
+                    src={project.img}
                     alt={project.title}
                     loading="lazy"
                     onError={handleError}

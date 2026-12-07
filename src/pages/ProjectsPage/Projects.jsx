@@ -1,6 +1,6 @@
 import PageHeader from "../../components/PageHeader/PageHeader.jsx";
 import ProjectCard from "../../components/ProjectCard/ProjectCard.jsx";
-import { projects, propertyRegions } from "../../data/projects.js";
+import { projects } from "../../data/projects.js";
 import "./Projects.css";
 
 export default function Projects() {
@@ -12,14 +12,6 @@ export default function Projects() {
                 crumb="Projects"
                 image="/images/headers/projects1.webp"
             />
-
-            <section className="section container">
-                <div className="project-grid">
-                    {propertyRegions.map((p, i) => (
-                        <ProjectCard key={p.slug} project={p} index={i} />
-                    ))}
-                </div>
-            </section>
 
             <section className="section container">
                 <div className="project-grid">
