@@ -7,7 +7,7 @@ import ServiceDetail from "./pages/ServiceDetailsPage/ServiceDetail.jsx";
 import Projects from "./pages/ProjectsPage/Projects.jsx";
 import Gallery from "./pages/GalleryPage/Gallery.jsx";
 import Learn from "./pages/LearnPage/Learn.jsx";
-import Blog from "./pages/BlogPage/Blog.jsx";
+import Blog from "./pages/BlogPage/Blog";
 import Contact from "./pages/ContactPage/Contact.jsx";
 import Book from "./pages/BookPage/Book.jsx";
 import NotFound from "./pages/NotFoundPage/NotFound.jsx";

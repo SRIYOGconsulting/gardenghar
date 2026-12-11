@@ -1,6 +1,6 @@
 import { useState } from "react";
 import BlogCard from "../../components/BlogCard/BlogCard.jsx";
-import { posts } from "../../data/blog.js";
+import { posts } from "../../data/blog";
 import PageHeader from "../../components/PageHeader/PageHeader.jsx";
 import "./Blog.css";
 import { SearchBar } from "../../components/SearchBar/SearchBar.jsx";

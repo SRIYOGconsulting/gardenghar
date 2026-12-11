@@ -1,3 +1,5 @@
+import type { BlogInterface } from "../types/blogInterface";
+
 const AUTHORS = {
     Ian: "Ian dooley",
     Urvesh: "Urvesh Ghelani",
@@ -6,7 +8,7 @@ const AUTHORS = {
     Jakie: "Jakie Neckos"
 };
 
-export const posts = [
+export const posts: BlogInterface[] = [
     {
         slug: "why-every-home-deserves-a-garden",
         group: "popular",

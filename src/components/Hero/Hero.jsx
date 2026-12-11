@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { slides } from "../../data/content.js";
+import { slides } from "../../data/content";
 import "./Hero.css";
 
 export default function Hero() {

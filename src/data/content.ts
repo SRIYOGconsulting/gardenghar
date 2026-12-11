@@ -1,4 +1,7 @@
-export const slides = [
+import { HomeBlogInterface } from "../types/blogInterface"
+import { slide, feature, HomeProject, testimonial } from "../types/contentInterface";
+
+export const slides: slide[] = [
     {
         title: "Gardening services in Dubai, United Arab Emirates",
         text: "One-time cleanups to regular maintenance, tailored to keep your garden fresh and vibrant.",
@@ -16,7 +19,7 @@ export const slides = [
     },
 ];
 
-export const features = [
+export const features: feature[] = [
     {
         title: "Trusted Gardeners",
         text: "All gardeners are verified and experienced.",
@@ -43,7 +46,7 @@ export const features = [
     },
 ];
 
-export const projects = [
+export const projects: HomeProject[] = [
     {
         slug: "al-barari",
         title: "Al Barari",
@@ -64,7 +67,7 @@ export const projects = [
     },
 ];
 
-export const posts = [
+export const posts: HomeBlogInterface[] = [
    {
         slug: "why-every-home-deserves-a-garden",
         group: "popular",
@@ -97,7 +100,7 @@ export const posts = [
     },
 ];
 
-export const testimonials = [
+export const testimonials: testimonial[] = [
     {
         name: "Mohmmed Hashimy",
         place: "Al Barari",
