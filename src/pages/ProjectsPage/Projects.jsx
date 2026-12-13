@@ -1,6 +1,6 @@
 import PageHeader from "../../components/PageHeader/PageHeader.jsx";
 import ProjectCard from "../../components/ProjectCard/ProjectCard.jsx";
-import { projects } from "../../data/projects.js";
+import { projects } from "../../data/projects";
 import "./Projects.css";
 
 export default function Projects() {

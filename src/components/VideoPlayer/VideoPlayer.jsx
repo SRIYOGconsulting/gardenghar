@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { thumbnailUrl, embedUrl } from "../../data/learn.js";
+import { thumbnailUrl, embedUrl } from "../../data/learn";
 import "./VideoPlayer.css";
 
 export default function VideoPlayer({ video, autoPlay = false }) {

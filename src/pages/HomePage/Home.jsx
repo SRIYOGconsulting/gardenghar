@@ -1,11 +1,11 @@
 import { Link } from "react-router-dom";
 import Hero from "../../components/Hero/Hero.jsx";
 import { features, projects, posts, testimonials } from "../../data/content";
-import { services } from "../../data/services.js";
+import { services } from "../../data/services";
 import ProjectCard from "../../components/ProjectCard/ProjectCard";
 import ServiceCard from "../../components/ServiceCard/ServiceCard.jsx";
 import BlogCard from "../../components/BlogCard/BlogCard.jsx";
-import { DEFAULT_PROFILE_PIC, getProfilePic } from "../../data/profilePics.js";
+import { DEFAULT_PROFILE_PIC, getProfilePic } from "../../data/profilePics";
 
 export default function Home() {
     return (

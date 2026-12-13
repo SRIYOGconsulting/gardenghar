@@ -1,4 +1,4 @@
-import { thumbnailUrl, formatDuration } from "../../data/learn.js";
+import { thumbnailUrl, formatDuration } from "../../data/learn";
 import "./VideoCard.css";
 
 export default function VideoCard({ video, onPlay }) {

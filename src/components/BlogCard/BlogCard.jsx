@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import "./BlogCard.css";
-import { DEFAULT_PROFILE_PIC, getProfilePic } from "../../data/profilePics.js";
+import { DEFAULT_PROFILE_PIC, getProfilePic } from "../../data/profilePics";
 
 export default function BlogCard({ post, variant = "recent", index = 0 }) {
     const to = `/blog/${post.slug}`;

@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useState } from "react";
-import { videos, categories } from "../../data/learn.js";
+import { videos, categories } from "../../data/learn";
 import PageHeader from "../../components/PageHeader/PageHeader.jsx";
 import VideoCard from "../../components/VideoCard/VideoCard.jsx";
 import VideoPlayer from "../../components/VideoPlayer/VideoPlayer";
