@@ -1,3 +1,8 @@
+export interface Faq {
+    q: string;
+    a: string;
+}
+
 export interface Service {
     slug: string;
     title: string;
@@ -5,9 +10,4 @@ export interface Service {
     short: string;
     body: string[];
     faqs: Faq[];
-}
-
-export interface Faq {
-    q: string;
-    a: string;
 }

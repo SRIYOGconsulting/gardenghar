@@ -1,4 +1,4 @@
-import type { BlogInterface } from "../types/blogInterface";
+import type { Post } from "../types/blogInterface";
 
 const AUTHORS = {
     Ian: "Ian dooley",
@@ -8,7 +8,7 @@ const AUTHORS = {
     Jakie: "Jakie Neckos"
 };
 
-export const posts: BlogInterface[] = [
+export const posts: Post[] = [
     {
         slug: "why-every-home-deserves-a-garden",
         group: "popular",

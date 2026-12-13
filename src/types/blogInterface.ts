@@ -1,6 +1,6 @@
 export type PostGroup = "popular" | "featured" | "recent";
 
-export interface BlogInterface {
+export interface Post {
     slug: string;
     group: PostGroup;
     author: string;
@@ -11,4 +11,4 @@ export interface BlogInterface {
     body: string[];
 }
 
-export type HomeBlogInterface = Omit<BlogInterface, "body">; 
+export type HomePost = Omit<Post, "body">; 
