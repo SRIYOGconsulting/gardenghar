@@ -3,8 +3,8 @@ import Hero from "../../components/Hero/Hero.jsx";
 import { features, projects, posts, testimonials } from "../../data/content";
 import { services } from "../../data/services";
 import ProjectCard from "../../components/ProjectCard/ProjectCard";
-import ServiceCard from "../../components/ServiceCard/ServiceCard.jsx";
-import BlogCard from "../../components/BlogCard/BlogCard.jsx";
+import ServiceCard from "../../components/ServiceCard/ServiceCard";
+import BlogCard from "../../components/BlogCard/BlogCard";
 import { DEFAULT_PROFILE_PIC, getProfilePic } from "../../data/profilePics";
 
 export default function Home() {

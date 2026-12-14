@@ -1,5 +1,5 @@
 import { useState } from "react";
-import BlogCard from "../../components/BlogCard/BlogCard.jsx";
+import BlogCard from "../../components/BlogCard/BlogCard";
 import { posts } from "../../data/blog";
 import PageHeader from "../../components/PageHeader/PageHeader.jsx";
 import "./Blog.css";

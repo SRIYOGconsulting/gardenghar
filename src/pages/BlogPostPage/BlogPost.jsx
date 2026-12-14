@@ -1,5 +1,5 @@
 import { Link, useParams } from "react-router-dom";
-import BlogCard from "../../components/BlogCard/BlogCard.jsx";
+import BlogCard from "../../components/BlogCard/BlogCard";
 import NotFound from "../NotFoundPage/NotFound.jsx";
 import { posts } from "../../data/blog";
 import { DEFAULT_PROFILE_PIC, getProfilePic } from "../../data/profilePics";
