@@ -1,7 +1,13 @@
 import { thumbnailUrl, formatDuration } from "../../data/learn";
+import type { Video } from "../../types/videoInterface";
 import "./VideoCard.css";
 
-export default function VideoCard({ video, onPlay }) {
+interface VideoCardProps{
+        video: Video;
+        onPlay: (video: Video) => void;
+    }
+
+export default function VideoCard({ video, onPlay }: VideoCardProps) {
     return (
         <button
             type="button"

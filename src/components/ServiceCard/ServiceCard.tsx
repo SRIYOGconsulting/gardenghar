@@ -1,7 +1,14 @@
 import { Link } from "react-router-dom";
+import type { Service } from "../../types/servicesInterface";
 import "./ServiceCard.css";
 
-export default function ServiceCard({ service, index = 0, showText = false }) {
+interface ServiceCardProps {
+    service: Service;
+    index: number;
+    showText: boolean;
+}
+
+export default function ServiceCard({ service, index = 0, showText = false }: ServiceCardProps) {
     const fallback = `/images/blogImg/blog${(index % 6) + 1}.webp`;
 
     const handleError = (e) => {

@@ -1,6 +1,7 @@
+import type { Project } from "../../types/projectsInterface";
 import "./ProjectCard.css";
 
-export default function ProjectCard({ project, index = 0 }) {
+export default function ProjectCard({ project }: { project: Project }) {
     const fallback = "/images/projects/resort.webp";
 
     const handleError = (e) => {
