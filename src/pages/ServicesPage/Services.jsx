@@ -1,5 +1,5 @@
 import PageHeader from "../../components/PageHeader/PageHeader.jsx";
-import ServiceCard from "../../components/ServiceCard/ServiceCard";
+import ServiceCard from "../../components/Cards/ServiceCard/ServiceCard.js";
 import { services } from "../../data/services";
 
 const categories = [...new Set(services.map((s) => s.category))];

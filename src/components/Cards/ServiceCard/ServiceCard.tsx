@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import type { Service } from "../../types/servicesInterface";
+import type { Service } from "../../../types/servicesInterface";
 import "./ServiceCard.css";
 
 interface ServiceCardProps {

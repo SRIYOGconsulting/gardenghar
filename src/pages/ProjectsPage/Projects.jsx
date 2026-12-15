@@ -1,5 +1,5 @@
 import PageHeader from "../../components/PageHeader/PageHeader.jsx";
-import ProjectCard from "../../components/ProjectCard/ProjectCard";
+import ProjectCard from "../../components/Cards/ProjectCard/ProjectCard.js";
 import { projects } from "../../data/projects";
 import "./Projects.css";
 

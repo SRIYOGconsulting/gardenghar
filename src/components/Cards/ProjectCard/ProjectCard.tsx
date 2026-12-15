@@ -1,4 +1,4 @@
-import type { Project } from "../../types/projectsInterface";
+import type { Project } from "../../../types/projectsInterface";
 import "./ProjectCard.css";
 
 export default function ProjectCard({ project }: { project: Project }) {

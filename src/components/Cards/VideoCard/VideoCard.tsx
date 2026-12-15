@@ -1,5 +1,5 @@
-import { thumbnailUrl, formatDuration } from "../../data/learn";
-import type { Video } from "../../types/videoInterface";
+import { thumbnailUrl, formatDuration } from "../../../data/learn";
+import type { Video } from "../../../types/videoInterface";
 import "./VideoCard.css";
 
 interface VideoCardProps{
