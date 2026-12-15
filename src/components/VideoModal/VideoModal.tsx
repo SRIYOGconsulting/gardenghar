@@ -1,12 +1,18 @@
 import { useEffect, useRef } from "react";
+import type { Video } from "../../types/videoInterface";
 import VideoPlayer from "../VideoPlayer/VideoPlayer";
 import "./VideoModal.css";
 
-export default function VideoModal({ video, onClose }) {
-    const closeRef = useRef(null);
+interface VideoModalProps {
+    video: Video;
+    onClose: () => void;
+}
+
+export default function VideoModal({ video, onClose }: VideoModalProps) {
+    const closeRef = useRef<HTMLButtonElement>(null);
 
     useEffect(() => {
-        const onKey = (e) => e.key === "Escape" && onClose();
+        const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
         document.addEventListener("keydown", onKey);
         const previousOverflow = document.body.style.overflow;
         document.body.style.overflow = "hidden";

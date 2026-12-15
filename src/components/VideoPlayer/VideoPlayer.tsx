@@ -1,8 +1,14 @@
 import { useState } from "react";
+import type { Video } from "../../types/videoInterface";
 import { thumbnailUrl, embedUrl } from "../../data/learn";
 import "./VideoPlayer.css";
 
-export default function VideoPlayer({ video, autoPlay = false }) {
+interface VideoPlayerProps {
+    video: Video;
+    autoPlay?: boolean;
+}
+
+export default function VideoPlayer({ video, autoPlay = false }: VideoPlayerProps) {
     const [playing, setPlaying] = useState(autoPlay);
 
     return (
