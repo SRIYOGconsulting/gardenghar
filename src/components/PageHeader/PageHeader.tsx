@@ -3,11 +3,11 @@ import { ReactNode, CSSProperties } from "react";
 import "./PageHeader.css";
 
 interface PageHeaderProps {
-    title: String;
-    subtitle: String;
-    crumb: String;
-    image: String;
-    imageMobile?: String;
+    title: string;
+    subtitle: string;
+    crumb: string;
+    image: string;
+    imageMobile?: string;
     children?: ReactNode;
 }
 

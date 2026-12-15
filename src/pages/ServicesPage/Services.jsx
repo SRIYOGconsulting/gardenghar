@@ -1,4 +1,4 @@
-import PageHeader from "../../components/PageHeader/PageHeader.jsx";
+import PageHeader from "../../components/PageHeader/PageHeader";
 import ServiceCard from "../../components/Cards/ServiceCard/ServiceCard.js";
 import { services } from "../../data/services";
 

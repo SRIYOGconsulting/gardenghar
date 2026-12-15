@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import Hero from "../../components/Hero/Hero.jsx";
+import Hero from "../../components/Hero/Hero";
 import { features, projects, posts, testimonials } from "../../data/content";
 import { services } from "../../data/services";
 import ProjectCard from "../../components/Cards/ProjectCard/ProjectCard.js";

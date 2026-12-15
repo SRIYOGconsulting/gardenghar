@@ -1,5 +1,5 @@
 import { Routes, Route } from "react-router-dom";
-import Layout from "./components/Layout/Layout.jsx";
+import Layout from "./components/Layout/Layout";
 import Home from "./pages/HomePage/Home.jsx";
 import About from "./pages/AboutPage/About.jsx";
 import Services from "./pages/ServicesPage/Services.jsx";

@@ -1,4 +1,4 @@
-import PageHeader from "../../components/PageHeader/PageHeader.jsx";
+import PageHeader from "../../components/PageHeader/PageHeader";
 import "./Gallery.css";
 
 const galleryImages1 = [

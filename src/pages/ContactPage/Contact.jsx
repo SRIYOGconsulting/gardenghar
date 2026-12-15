@@ -1,5 +1,5 @@
 import { useState } from "react";
-import PageHeader from "../../components/PageHeader/PageHeader.jsx";
+import PageHeader from "../../components/PageHeader/PageHeader";
 import "./Contact.css";
 
 export default function Contact() {

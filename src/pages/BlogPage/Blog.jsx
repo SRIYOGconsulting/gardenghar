@@ -1,9 +1,9 @@
 import { useState } from "react";
 import BlogCard from "../../components/Cards/BlogCard/BlogCard";
 import { posts } from "../../data/blog";
-import PageHeader from "../../components/PageHeader/PageHeader.jsx";
+import PageHeader from "../../components/PageHeader/PageHeader";
 import "./Blog.css";
-import { SearchBar } from "../../components/SearchBar/SearchBar.jsx";
+import { SearchBar } from "../../components/SearchBar/SearchBar";
 
 export default function Blog() {
     const [query, setQuery] = useState("");

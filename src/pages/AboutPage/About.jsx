@@ -1,4 +1,4 @@
-import PageHeader from "../../components/PageHeader/PageHeader.jsx";
+import PageHeader from "../../components/PageHeader/PageHeader";
 import { about } from "../../data/about";
 
 export default function About() {

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import PageHeader from "../../components/PageHeader/PageHeader.jsx";
+import PageHeader from "../../components/PageHeader/PageHeader";
 import { services } from "../../data/services";
 
 export default function Book() {

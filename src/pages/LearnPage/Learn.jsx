@@ -1,11 +1,11 @@
 import { useCallback, useMemo, useState } from "react";
 import { videos, categories } from "../../data/learn";
-import PageHeader from "../../components/PageHeader/PageHeader.jsx";
+import PageHeader from "../../components/PageHeader/PageHeader";
 import VideoCard from "../../components/Cards/VideoCard/VideoCard";
 import VideoPlayer from "../../components/VideoPlayer/VideoPlayer";
 import VideoModal from "../../components/VideoModal/VideoModal";
 import "./Learn.css";
-import { SearchBar } from "../../components/SearchBar/SearchBar.jsx";
+import { SearchBar } from "../../components/SearchBar/SearchBar";
 
 const ALL = "All";
 const featured = videos[2];
