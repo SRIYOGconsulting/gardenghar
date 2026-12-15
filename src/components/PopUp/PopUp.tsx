@@ -31,7 +31,7 @@ const PopUp = () => {
         }
     });
     const [showPopUp, setShowPopUp] = useState(!seen);
-    const [imageSrc, setImageSrc] = useState(null);
+    const [imageSrc, setImageSrc] = useState<string | null>(null);
 
     const handleClose = () => {
         document.body.style.overflow = "auto";
