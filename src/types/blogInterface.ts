@@ -8,7 +8,7 @@ export interface Post {
     read: string;
     title: string;
     excerpt: string;
-    body: string[];
+    body?: string[];
 }
 
 export type HomePost = Omit<Post, "body">; 
