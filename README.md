@@ -3,4 +3,4 @@
     npm install
     npm run dev
 
-Edit text and lists in `src/data/content.js`.
+Edit text and lists in `src/data/content.ts`.
