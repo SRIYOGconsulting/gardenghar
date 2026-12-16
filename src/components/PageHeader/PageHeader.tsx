@@ -6,7 +6,7 @@ interface PageHeaderProps {
     title: string;
     subtitle: string;
     crumb: string;
-    image: string;
+    image?: string;
     imageMobile?: string;
     children?: ReactNode;
 }
