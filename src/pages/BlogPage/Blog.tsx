@@ -48,7 +48,10 @@ export default function Blog() {
                 ) : (
                     <>
                         <h2 className="blog-title">Popular Post</h2>
+                        
+                        {popular && (
                         <BlogCard post={popular} variant="popular" index={0} />
+                        )}
 
                         <h2 className="blog-title">Featured Posts</h2>
                         <div className="blog-grid2">

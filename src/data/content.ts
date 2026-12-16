@@ -1,4 +1,4 @@
-import { HomePost } from "../types/blogInterface"
+import { PostPreview } from "../types/blogInterface"
 import { slide, feature, HomeProject, testimonial } from "../types/contentInterface";
 
 export const slides: slide[] = [
@@ -67,7 +67,7 @@ export const projects: HomeProject[] = [
     },
 ];
 
-export const posts: HomePost[] = [
+export const posts: PostPreview[] = [
    {
         slug: "why-every-home-deserves-a-garden",
         group: "popular",

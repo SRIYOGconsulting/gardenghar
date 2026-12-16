@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
 import { DEFAULT_PROFILE_PIC, getProfilePic } from "../../../data/profilePics";
-import type { Post } from "../../../types/blogInterface";
+import type { PostPreview } from "../../../types/blogInterface";
 import "./BlogCard.css";
 
 interface BlogpostProps {
-    post: Post;
+    post: PostPreview;
     variant?: string;
     index: number;
 }
