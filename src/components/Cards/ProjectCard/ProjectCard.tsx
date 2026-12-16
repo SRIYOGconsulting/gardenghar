@@ -1,10 +1,11 @@
 import type { Project } from "../../../types/projectsInterface";
+import type { SyntheticEvent } from "react";
 import "./ProjectCard.css";
 
 export default function ProjectCard({ project }: { project: Project }) {
     const fallback = "/images/projects/resort.webp";
 
-    const handleError = (e) => {
+    const handleError = (e: SyntheticEvent<HTMLImageElement>) => {
         if (!e.currentTarget.src.endsWith(fallback)) {
             e.currentTarget.src = fallback;
         }
