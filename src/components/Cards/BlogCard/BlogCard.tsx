@@ -5,7 +5,7 @@ import "./BlogCard.css";
 
 interface BlogpostProps {
     post: Post;
-    variant: string;
+    variant?: string;
     index: number;
 }
 

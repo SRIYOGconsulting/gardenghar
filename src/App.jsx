@@ -1,17 +1,17 @@
 import { Routes, Route } from "react-router-dom";
 import Layout from "./components/Layout/Layout";
-import Home from "./pages/HomePage/Home.jsx";
+import Home from "./pages/HomePage/Home";
 import About from "./pages/AboutPage/About";
-import Services from "./pages/ServicesPage/Services.jsx";
-import ServiceDetail from "./pages/ServiceDetailsPage/ServiceDetails.jsx";
-import Projects from "./pages/ProjectsPage/Projects.jsx";
-import Gallery from "./pages/GalleryPage/Gallery.jsx";
-import Learn from "./pages/LearnPage/Learn.jsx";
+import Services from "./pages/ServicesPage/Services";
+import ServiceDetail from "./pages/ServiceDetailsPage/ServiceDetails";
+import Projects from "./pages/ProjectsPage/Projects";
+import Gallery from "./pages/GalleryPage/Gallery";
+import Learn from "./pages/LearnPage/Learn";
 import Blog from "./pages/BlogPage/Blog";
-import Contact from "./pages/ContactPage/Contact.jsx";
-import Book from "./pages/BookPage/Book.jsx";
-import NotFound from "./pages/NotFoundPage/NotFound.jsx";
-import BlogPost from "./pages/BlogPostPage/BlogPost.jsx";
+import Contact from "./pages/ContactPage/Contact";
+import Book from "./pages/BookPage/Book";
+import NotFound from "./pages/NotFoundPage/NotFound";
+import BlogPost from "./pages/BlogPostPage/BlogPost";
 
 export default function App() {
     return (

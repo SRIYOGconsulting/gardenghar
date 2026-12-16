@@ -8,6 +8,7 @@ export default function Book() {
         <>
             <PageHeader
                 title="Book a Service"
+                subtitle="Book A gardening Service through Gulf Gardening."
                 crumb="Projects"
                 image="/images/headers/book.webp"
             />
