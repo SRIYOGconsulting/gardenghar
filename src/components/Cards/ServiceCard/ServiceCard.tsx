@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import type { Service } from "../../../types/servicesInterface";
 import "./ServiceCard.css";
+import { SyntheticEvent } from "react";
 
 interface ServiceCardProps {
     service: Service;
@@ -11,7 +12,7 @@ interface ServiceCardProps {
 export default function ServiceCard({ service, index = 0, showText = false }: ServiceCardProps) {
     const fallback = `/images/blogImg/blog${(index % 6) + 1}.webp`;
 
-    const handleError = (e) => {
+    const handleError = (e: SyntheticEvent<HTMLImageElement>) => {
         if (!e.currentTarget.src.endsWith(fallback)) {
             e.currentTarget.src = fallback;
         }
