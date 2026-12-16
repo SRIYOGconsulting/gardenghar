@@ -10,7 +10,7 @@ export default function Projects() {
                 title="Garden Development Projects"
                 subtitle="Showcasing our finest gardening and landscaping works — from home gardens to corporate spaces, each project is a step towards greener living."
                 crumb="Projects"
-                image="/images/headers/projects1.webp"
+                image="/images/headers/projects.webp"
             />
 
             <section className="section container">

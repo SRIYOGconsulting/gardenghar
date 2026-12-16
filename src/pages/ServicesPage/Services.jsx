@@ -11,7 +11,7 @@ export default function Services() {
                 title="Our Services"
                 subtitle="Best Gardening and landscaping in Dubai Nepal"
                 crumb="Services"
-                image="/images/headers/projects3.webp"
+                image="/images/headers/services.webp"
             />
 
             {categories.map((cat) => (

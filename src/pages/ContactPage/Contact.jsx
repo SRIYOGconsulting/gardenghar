@@ -17,7 +17,7 @@ export default function Contact() {
                 title="Contact Us"
                 subtitle="Please Contact us if you need a gardening service in Dubai, United Arab Emirates"
                 crumb="Contact"
-                image="/images/headers/projects6.webp"
+                image="/images/headers/contact.webp"
             />
             <section className="section container narrow">
                 {sent ? (

@@ -7,6 +7,7 @@ export default function About() {
             <PageHeader
                 title="About Us"
                 crumb="About"
+                image="/images/headers/about.webp"
                 subtitle="Best Gardening Services in Dubai, Dubai, United Arab Emirates"
             />
 

@@ -35,7 +35,7 @@ export default function Gallery() {
                 title="The Gallery"
                 subtitle="Showcasing our finest gardening and landscaping Pictures in Dubai, United Arab Emirates"
                 crumb="Services"
-                image="/images/headers/projects2.webp"
+                image="/images/headers/gallery.webp"
             />
             <section className="section container">
                 <h2> Top Services </h2>
