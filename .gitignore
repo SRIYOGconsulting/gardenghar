@@ -1,4 +1,27 @@
+# dependencies
 node_modules
+
+# next.js
+.next
+out
+next-env.d.ts
+
+# production
+build
 dist
+
+# env files
+.env*
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+npm-debug.log*
+
+# vercel
+.vercel
+
+# local tools
 Image-Compresser
 config.bat
