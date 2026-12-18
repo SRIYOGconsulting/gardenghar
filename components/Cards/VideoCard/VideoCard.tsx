@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { thumbnailUrl, formatDuration } from "../../../data/learn";
 import type { Video } from "../../../types/videoInterface";
 import "./VideoCard.css";
@@ -16,13 +17,14 @@ export default function VideoCard({ video, onPlay }: VideoCardProps) {
             aria-label={`Play video: ${video.title}`}
         >
             <span className="video-card__thumb">
-                <img
+                <Image
                     src={thumbnailUrl(video.id)}
                     alt=""
                     width="480"
                     height="360"
                     loading="lazy"
                     decoding="async"
+                    unoptimized
                 />
                 <span className="video-card__play" aria-hidden="true">
                     <svg

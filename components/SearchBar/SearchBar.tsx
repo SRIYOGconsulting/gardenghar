@@ -1,4 +1,5 @@
 import "./SearchBar.css";
+import Image from "next/image";
 
 interface SearchBarProps {
     value: string;
@@ -9,10 +10,12 @@ export function SearchBar({ value, onChange }: SearchBarProps) {
     return (
         <>
             <div className="search">
-                <img
+                <Image
                     src="/svg/BlogPage-svg/search.svg"
                     alt="a search icon"
                     className="svg-img"
+                    width={16}
+                    height={16}
                 />
                 <input
                     type="search"

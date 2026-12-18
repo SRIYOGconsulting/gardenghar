@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import BlogCard from "../../components/Cards/BlogCard/BlogCard";
 import { posts } from "../../data/blog";
 import { DEFAULT_PROFILE_PIC, getProfilePic } from "../../data/profilePics";
@@ -23,10 +24,12 @@ export default function BlogPost({ slug }: { slug: string }) {
                     </p>
                     <h1 className="post-title">{post.title}</h1>
                     <div className="blog-meta center">
-                        <img
+                        <Image
                             className="profile-pic"
                             src={getProfilePic(post.author)}
                             alt={`${post.author} profile`}
+                            width={40}
+                            height={40}
                             onError={(event) => {
                                 event.currentTarget.onerror = null;
                                 event.currentTarget.src = DEFAULT_PROFILE_PIC;
@@ -37,10 +40,12 @@ export default function BlogPost({ slug }: { slug: string }) {
                         <span>{post.date}</span>
                         <span className="sep">•</span>
                         <span>
-                            <img
+                            <Image
                                 src="/svg/BlogPage-svg/clock.svg"
                                 alt="a clock icon"
                                 className="svg-img"
+                                width={16}
+                                height={16}
                             />{" "}
                             {post.read}
                         </span>
@@ -49,7 +54,13 @@ export default function BlogPost({ slug }: { slug: string }) {
             </section>
 
             <article className="section container narrow-text">
-                <img className="post-img" src={image} alt={post.title} />
+                <Image
+                    className="post-img"
+                    src={image}
+                    alt={post.title}
+                    width={1200}
+                    height={800}
+                />
                 {post.body.map((para, i) => (
                     <p key={i}>{para}</p>
                 ))}

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import "./PopUp.css";
 import FloatingButtons from "../FloatingButtons/FloatingButtons";
 
@@ -78,7 +79,13 @@ const PopUp = () => {
                     X
                 </button>
 
-                <img src={imageSrc} alt="Advertisement" className="PopUp-img" />
+                <Image
+                    src={imageSrc}
+                    alt="Advertisement"
+                    className="PopUp-img"
+                    width={1200}
+                    height={1200}
+                />
             </div>
 
             <FloatingButtons />

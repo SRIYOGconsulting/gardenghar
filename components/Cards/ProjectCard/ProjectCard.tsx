@@ -3,6 +3,7 @@
 import type { Project } from "../../../types/projectsInterface";
 import type { SyntheticEvent } from "react";
 import "./ProjectCard.css";
+import Image from "next/image";
 
 export default function ProjectCard({ project }: { project: Project }) {
     const fallback = "/images/projects/resort.webp";
@@ -16,9 +17,11 @@ export default function ProjectCard({ project }: { project: Project }) {
     return (
         <article className="project-card">
             <div className="project-img">
-                <img
+                <Image
                     src={project.img}
                     alt={project.title}
+                    width={1200}
+                    height={800}
                     loading="lazy"
                     onError={handleError}
                 />

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import type { Video } from "../../types/videoInterface";
 import { thumbnailUrl, embedUrl } from "../../data/learn";
 import "./VideoPlayer.css";
@@ -29,12 +30,13 @@ export default function VideoPlayer({ video, autoPlay = false }: VideoPlayerProp
                     onClick={() => setPlaying(true)}
                     aria-label={`Play video: ${video.title}`}
                 >
-                    <img
+                    <Image
                         src={thumbnailUrl(video.id)}
                         alt=""
-                        width="480"
-                        height="360"
+                        width={480}
+                        height={360}
                         decoding="async"
+                        unoptimized
                     />
                     <span className="video-player__play" aria-hidden="true">
                         <svg

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import Hero from "../../components/Hero/Hero";
 import { features, projects, posts, testimonials } from "../../data/content";
 import { services } from "../../data/services";
@@ -20,7 +21,12 @@ export default function Home() {
                     {features.map((f) => (
                         <div className="card" key={f.title}>
                             <div className="icon-circle">
-                                <img src={f.image} alt={f.bgtext} />
+                                <Image
+                                    src={f.image}
+                                    alt={f.bgtext}
+                                    width={48}
+                                    height={48}
+                                />
                             </div>
                             <h3>{f.title}</h3>
                             <p>{f.text}</p>
@@ -82,10 +88,12 @@ export default function Home() {
                             className="card testimonial-card"
                             key={t.name}
                         >
-                            <img
+                            <Image
                                 className="profile-pic"
                                 src={getProfilePic(t.name)}
                                 alt={`${t.name} profile`}
+                                width={50}
+                                height={50}
                                 onError={(event) => {
                                     event.currentTarget.onerror = null;
                                     event.currentTarget.src =

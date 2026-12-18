@@ -1,4 +1,5 @@
 import PageHeader from "../../components/PageHeader/PageHeader";
+import Image from "next/image";
 import "./Gallery.css";
 
 const galleryImages1 = [
@@ -41,10 +42,12 @@ export default function Gallery() {
                 <h2> Top Services </h2>
                 <div className="gallery-grid">
                     {galleryImages1.map((image, i) => (
-                        <img
+                        <Image
                             className="img tall"
                             src={image}
                             alt={`Gallery image ${i + 1}`}
+                            width={1200}
+                            height={900}
                             key={i}
                         />
                     ))}
@@ -55,10 +58,12 @@ export default function Gallery() {
                 <h2>Indoor/Outdoor plant</h2>
                 <div className="gallery-grid">
                     {galleryImages2.map((image, i) => (
-                        <img
+                        <Image
                             className="img tall"
                             src={image}
                             alt={`Gallery image ${i + 1}`}
+                            width={1200}
+                            height={900}
                             key={i}
                         />
                     ))}
@@ -69,10 +74,12 @@ export default function Gallery() {
                 <h2>Gallery</h2>
                 <div className="gallery-grid">
                     {galleryImages3.map((image, i) => (
-                        <img
+                        <Image
                             className="img tall"
                             src={image}
                             alt={`Gallery image ${i + 1}`}
+                            width={1200}
+                            height={900}
                             key={i}
                         />
                     ))}

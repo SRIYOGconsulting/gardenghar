@@ -1,4 +1,5 @@
 import PageHeader from "../../components/PageHeader/PageHeader";
+import Image from "next/image";
 import { about } from "../../data/about";
 
 export default function About() {
@@ -21,9 +22,11 @@ export default function About() {
                 <div className="container grid3">
                     <div className="card">
                         <div className="icon-circle">
-                            <img
+                            <Image
                                 src="/svg/AboutPage-svg/dart.svg"
                                 alt="A dart logo that represents mission of the company."
+                                width={48}
+                                height={48}
                             />
                         </div>
                         <h3>Mission</h3>
@@ -31,9 +34,11 @@ export default function About() {
                     </div>
                     <div className="card">
                         <div className="icon-circle">
-                            <img
+                            <Image
                                 src="/svg/AboutPage-svg/goal.svg"
                                 alt="A goal logo that represents Motive of the company"
+                                width={48}
+                                height={48}
                             />
                         </div>
                         <h3>Motive</h3>
@@ -41,9 +46,11 @@ export default function About() {
                     </div>
                     <div className="card">
                         <div className="icon-circle">
-                            <img
+                            <Image
                                 src="/svg/AboutPage-svg/eye.svg"
                                 alt="An eye logo that represnts vision of the company"
+                                width={48}
+                                height={48}
                             />
                         </div>
                         <h3>Vision</h3>

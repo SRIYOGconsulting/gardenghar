@@ -1,3 +1,4 @@
+import Image from "next/image";
 import "./FloatingButtons.css";
 
 export default function FloatingButtons() {
@@ -8,10 +9,12 @@ export default function FloatingButtons() {
                 className="fab call"
                 aria-label="Call us"
             >
-                <img
+                <Image
                     src="/svg/Layout-svg/phone2.svg"
                     alt="a phone icon"
                     className="svg-img"
+                    width={37}
+                    height={37}
                 />
             </a>
             <a
@@ -21,10 +24,12 @@ export default function FloatingButtons() {
                 rel="noreferrer"
                 aria-label="WhatsApp"
             >
-                <img
+                <Image
                     src="/svg/Layout-svg/whatsapp.svg"
                     alt="a whatsapp icon"
                     className="svg-img"
+                    width={37}
+                    height={37}
                 />
             </a>
         </div>

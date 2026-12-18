@@ -1,5 +1,6 @@
 import Link from "next/link";
 import "./Footer.css";
+import Image from "next/image";
 
 export default function Footer() {
     return (
@@ -23,10 +24,12 @@ export default function Footer() {
                 <div className="container grid4">
                     <div>
                         <div className="footer-brand">
-                            <img
+                            <Image
                                 src="/favicon/favicon-64x64.png"
                                 alt=""
                                 className="logo-icon"
+                                width={64}
+                                height={64}
                             />
                             <h3>Gulf Gardening</h3>
                         </div>

@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { Service } from "../../../types/servicesInterface";
 import "./ServiceCard.css";
 import { SyntheticEvent } from "react";
+import Image from "next/image";
 
 interface ServiceCardProps {
     service: Service;
@@ -22,10 +23,12 @@ export default function ServiceCard({ service, index = 0, showText = false }: Se
 
     return (
         <div className="card service-card">
-            <img
+            <Image
                 className="img"
                 src={`/images/services/${service.slug}.webp`}
                 alt={service.title}
+                width={1200}
+                height={800}
                 loading="lazy"
                 onError={handleError}
             />
