@@ -2,9 +2,9 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import NavLink from "./NavLink";
 import "./Navbar.css";
+import Image from "next/image";
 
 const links = [
     ["/", "Home"],
@@ -39,8 +39,6 @@ export default function Navbar() {
                             src="/favicon/favicon-64x64.png"
                             alt=""
                             className="logo-icon"
-                            width={64}
-                            height={64}
                         />
                         Gulf Gardening
                     </Link>
@@ -51,8 +49,6 @@ export default function Navbar() {
                                 <Image
                                     src="/svg/Layout-svg/phone1.svg"
                                     alt="A phone icon"
-                                    width={24}
-                                    height={24}
                                 />
                             </a>
                         </div>
@@ -61,12 +57,7 @@ export default function Navbar() {
                             onClick={() => setOpen(true)}
                             aria-label="Menu"
                         >
-                            <Image
-                                src="/svg/Layout-svg/hamburger.svg"
-                                alt=""
-                                width={24}
-                                height={24}
-                            />
+                            <Image src="/svg/Layout-svg/hamburger.svg" alt="A menu button"/>
                         </button>
                     </div>
 
@@ -85,8 +76,6 @@ export default function Navbar() {
                                     src="/favicon/favicon-64x64.png"
                                     alt=""
                                     className="logo-icon"
-                                    width={64}
-                                    height={64}
                                 />
                                 Gulf Gardening
                             </Link>
