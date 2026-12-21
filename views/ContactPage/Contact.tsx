@@ -4,17 +4,38 @@ import { ChangeEvent, SyntheticEvent, useState } from "react";
 import PageHeader from "../../components/PageHeader/PageHeader";
 import "./Contact.css";
 
+
 export default function Contact() {
     const [form, setForm] = useState({ name: "", email: "", message: "" });
-    const [sent, setSent] = useState(false);
+    const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+    const [errors, setErrors] = useState<Record<string, string[]>>({});
+
+    async function handleSubmit(e: SyntheticEvent<HTMLFormElement>) {
+        e.preventDefault();
+        setStatus("loading");
+        setErrors({});
+
+        try {
+            const res = await fetch("/api/contact", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(form),
+        });
+
+        if (res.ok) {
+            setStatus("success");
+            return;
+        } 
+            
+            const data = await res.json();
+            setErrors(data.errors ?? {});
+            setStatus("error");
+        } catch {
+            setStatus("error");
+        }
+    }
 
     const update = (e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => setForm({ ...form, [e.target.name]: e.target.value });
-
-    const submit = (e: SyntheticEvent<HTMLFormElement>) => {
-        e.preventDefault();
-        console.log(form);
-        setSent(true);
-    };
 
     return (
         <>
@@ -25,10 +46,10 @@ export default function Contact() {
                 image="/images/headers/contact.webp"
             />
             <section className="section container narrow">
-                {sent ? (
+                {status === "success" ? (
                     <p>Thanks, {form.name}! We will reply soon.</p>
                 ) : (
-                    <form onSubmit={submit} className="form">
+                    <form onSubmit={handleSubmit} className="form">
                         <input
                             name="name"
                             placeholder="Your name"
@@ -36,6 +57,7 @@ export default function Contact() {
                             onChange={update}
                             required
                         />
+                        {errors.name && <p className="error">{errors.name[0]}</p>}
                         <input
                             name="email"
                             type="email"
@@ -44,6 +66,7 @@ export default function Contact() {
                             onChange={update}
                             required
                         />
+                        {errors.email && <p className="error">{errors.email[0]}</p>}
                         <textarea
                             name="message"
                             rows={5}
@@ -52,7 +75,14 @@ export default function Contact() {
                             onChange={update}
                             required
                         />
-                        <button className="btn">Send</button>
+                        {errors.message && <p className="error">{errors.message[0]}</p>}
+
+                        <button className="btn" disabled={status === "loading"}>
+                            {status === "loading" ? "Sending..." : "Send"}
+                        </button>
+                        {status === "error" && Object.keys(errors).length === 0 && (
+                        <p className="error">Something went wrong. Please try again.</p>
+                        )}
                     </form>
                 )}
             </section>
