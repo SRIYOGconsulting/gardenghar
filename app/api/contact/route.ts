@@ -1,6 +1,8 @@
 import { z } from "zod";
 import { NextResponse } from "next/server";
 import { contactSchema } from "@/lib/validation/contactValidation";
+import { connectDB } from "@/lib/db";
+import { Contact } from "@/models/contactModel";
 
 export async function POST(request: Request) {
   let body: unknown;
@@ -18,6 +20,12 @@ export async function POST(request: Request) {
     );
   }
 
-  console.log("New contact message:", result.data); // temporary
-  return NextResponse.json({ ok: true }, { status: 201 });
+  try {
+    await connectDB();
+    await Contact.create(result.data);
+    return NextResponse.json({ ok:true}, { status: 201 });
+  } catch (error) {
+    console.error("Failed to save contact message:", error);
+    return NextResponse.json({ error: "server error"}, { status: 500 });
+  }
 }
