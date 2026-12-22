@@ -5,3 +5,5 @@ export const contactSchema = z.object({
     email: z.string().trim().pipe(z.email()),
     message: z.string().trim().min(5).max(2000),
 });
+
+export type ContactInput = z.infer<typeof contactSchema>;
