@@ -23,7 +23,7 @@ export default function Book() {
                 image="/images/headers/book.webp"
             />
             <section className="section container">
-                {done ? (
+                {done &&
                     <>
                         <div className="booking-confirmation" role="status">
                             <h2>Thank you for your request!</h2>
@@ -32,60 +32,48 @@ export default function Book() {
                                 preferred date.
                             </p>
                         </div>
-
-                        <h2 className="booking-explore-title">Explore more</h2>
-                        <div className="grid3">
-                            {services.slice(0, 4).map((s) => (
-                                <ServiceCard
-                                    key={s.slug}
-                                    service={s}
-                                    index={services.indexOf(s)}
-                                    showText
-                                />
-                            ))}
-                        </div>
                     </>
-                ) : (
-                    <div className="narrow">
-                        <form
-                            className="form"
-                            onSubmit={(e) => {
-                                e.preventDefault();
-                                setDone(true);
-                            }}
-                        >
-                            <input placeholder="Your name" required />
-                            <PhoneInput
-                                className="book-phone-input"
-                                name="phone"
-                                type="tel"
-                                placeholder="Phone"
-                                autoComplete="tel"
-                                aria-label="Phone"
-                                defaultCountry="AE"
-                                value={phone}
-                                onChange={setPhone}
-                                required
-                            />
-                            <select required defaultValue="">
-                                <option value="" disabled>
-                                    Choose a service
-                                </option>
-                                {services.map((s) => (
-                                    <option key={s.slug}>{s.title}</option>
-                                ))}
-                            </select>
-                            <input type="date" min={minDate} required />
-                            <textarea
-                                rows={5}
-                                placeholder="Inform us about your special requirements"
-                            />
-                            <button type="submit" className="btn book-btn">
-                                Request booking
-                            </button>
-                        </form>
-                    </div>
-                )}
+                }
+                
+                <div className="narrow">
+                    <form
+                        className="form"
+                        onSubmit={(e) => {
+                            e.preventDefault();
+                            setDone(true);
+                        }}
+                    >
+                        <input placeholder="Your name" required />
+                        <PhoneInput
+                            className="book-phone-input"
+                            name="phone"
+                            type="tel"
+                            placeholder="Phone"
+                            autoComplete="tel"
+                            aria-label="Phone"
+                            defaultCountry="AE"
+                            value={phone}
+                            onChange={setPhone}
+                            required
+                        />
+                        <select required defaultValue="">
+                            <option value="" disabled>
+                                Choose a service
+                            </option>
+                            {services.map((s) => (
+                                <option key={s.slug}>{s.title}</option>
+                            ))}
+                        </select>
+                        <input type="date" min={minDate} required />
+                        <textarea
+                            rows={5}
+                            placeholder="Inform us about your special requirements"
+                        />
+                        <button type="submit" className="btn book-btn">
+                            Request booking
+                        </button>
+                    </form>
+                </div>
             </section>
         </>
     );

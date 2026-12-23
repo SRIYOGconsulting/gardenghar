@@ -45,6 +45,7 @@
     border-radius: 16px;
     background: var(--light);
     text-align: center;
+    margin-bottom: 30px;
 }
 
 .booking-confirmation h2 {
