@@ -12,7 +12,6 @@ build
 dist
 
 # env files
-.env.local
 
 # misc
 .DS_Store
