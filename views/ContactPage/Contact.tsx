@@ -3,6 +3,7 @@
 import { ChangeEvent, SyntheticEvent, useState } from "react";
 import PageHeader from "../../components/PageHeader/PageHeader";
 import "./Contact.css";
+import ThankYou from "@/components/ThankYouMessage/ThankYou";
 
 
 export default function Contact() {
@@ -46,9 +47,11 @@ export default function Contact() {
                 image="/images/headers/contact.webp"
             />
             <section className="section container narrow">
-                {status === "success" ? (
-                    <p>Thanks, {form.name}! We will reply soon.</p>
-                ) : (
+                {status === "success" &&
+                    <>
+                        <ThankYou />
+                    </>
+                }
                     <form onSubmit={handleSubmit} className="form">
                         <input
                             name="name"
@@ -84,7 +87,6 @@ export default function Contact() {
                         <p className="error">Something went wrong. Please try again.</p>
                         )}
                     </form>
-                )}
             </section>
             <section className="section alt">
                 <div className="container">
