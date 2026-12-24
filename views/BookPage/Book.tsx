@@ -6,7 +6,7 @@ import "react-phone-number-input/style.css";
 import PageHeader from "../../components/PageHeader/PageHeader";
 import { services } from "../../data/services";
 import "./Book.css";
-import ServiceCard from "@/components/Cards/ServiceCard/ServiceCard";
+import ThankYou from "../../components/ThankYouMessage/ThankYou";
 
 export default function Book() {
     const [done, setDone] = useState(false);
@@ -25,13 +25,7 @@ export default function Book() {
             <section className="section container">
                 {done &&
                     <>
-                        <div className="booking-confirmation" role="status">
-                            <h2>Thank you for your request!</h2>
-                            <p>
-                                We will call you shortly to confirm your service and
-                                preferred date.
-                            </p>
-                        </div>
+                        <ThankYou />
                     </>
                 }
                 
