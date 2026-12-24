@@ -1,7 +1,7 @@
 export const DEFAULT_PROFILE_PIC = "/profile-pic/vicky-hladynets.webp";
 
 const profilePics: Record<string, string> = {
-    "Ian dooley": "/profile-pic/joseph-gonzalez",
+    "Ian dooley": "/profile-pic/joseph-gonzalez.webp",
     "Eric Edwan": "/profile-pic/eric.webp",
     "jurica koletic": "/profile-pic/jurica-koletic.webp",
     "Urvesh Ghelani": "/profile-pic/Urvesh Ghelani.webp",
