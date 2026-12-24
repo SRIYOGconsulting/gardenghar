@@ -9,6 +9,12 @@ export const bookingSchema = z.object({
     service: z
         .string()
         .refine((t) => serviceTitles.includes(t),"Please choose a service"),
-    date: z.coerce.date(),
+    date: z.coerce.date().refine((d) => {
+    const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            return d >= today;
+        }, "Please choose a future date"),
     notes: z.string().trim().max(1000).optional(),
-})
+});
+
+export type BookingInput = z.infer<typeof bookingSchema>;
