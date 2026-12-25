@@ -42,3 +42,7 @@
     margin-top: 30px;
     margin-bottom: 30px;
 }
+
+.error {
+    color: rgb(197, 20, 20);
+}
