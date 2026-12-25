@@ -60,7 +60,7 @@ export default function Contact() {
                             onChange={update}
                             required
                         />
-                        {errors.name && <p className="error">{errors.name[0]}</p>}
+                        {errors.name && <p className="error">Expected Name to have greater than or equal to 2 words.</p>}
                         <input
                             name="email"
                             type="email"
@@ -78,7 +78,7 @@ export default function Contact() {
                             onChange={update}
                             required
                         />
-                        {errors.message && <p className="error">{errors.message[0]}</p>}
+                        {errors.message && <p className="error">Expected Message to be greater than or equal to 5 words.</p>}
 
                         <button className="btn" disabled={status === "loading"}>
                             {status === "loading" ? "Sending..." : "Send"}

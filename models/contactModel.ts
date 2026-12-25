@@ -1,5 +1,5 @@
 import { Schema, models, model } from "mongoose";
-import { ContactInput } from "@/lib/validation/contactValidation";
+import type { ContactInput } from "@/lib/validation/contactValidation";
 
 const contactSchema = new Schema<ContactInput>(
     {
